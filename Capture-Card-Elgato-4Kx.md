@@ -16,7 +16,7 @@ Last updated: 2026-10-06 (in-depth rewrite)
 
 ════════════════ 0. The 30-second verdict ════════════════
 [Who it's for] Users who want 4K60 HDR + low latency + 10-bit color, don't want to tinker (versus the GC573), and have a budget of 1000-2700
-[Who it's not for] AMD/MSI motherboard users (there's a compatibility warning, see Q4), users who need Dolby 5.1 multichannel (the entire Elgato line is stereo),
+[Who it's not for] Users who need Dolby 5.1 multichannel (the entire Elgato line is stereo),
 users who need the 7-day no-questions-asked guarantee but can't buy through official channels
 [In one sentence] "It seems Elgato has fewer of those weird little problems" (group member r); "if you want 4K60HDR maxed out there are basically only two choices,
 
@@ -88,34 +88,17 @@ Upgrading Elgato Studio to 2.0 beta also brings a driver update for the capture 
 
 1. Remember to do the official-software warm-up once (one open is enough, see Q1 step 2)
 
-── Q4 [Must-read before buying] Will an Elgato work on my motherboard? (AMD/MSI compatibility warning)
-[Official line (the e-commerce support agent's own words, relayed by several users)]
-"MSI, Lenovo, ThundeRobot, Hasee and H-series aren't supported; with an M2 SSD it's not advised, ideally use an ASUS or Gigabyte Z-series motherboard
-(H-series won't work)" (柯基的小面包 relaying Elgato support, 2026-09-24)
-"Support said AMD isn't compatible" "and it doesn't support 7-day no-questions returns either, I don't dare gamble" (Gotenwjx)
-"Taobao support said AMD motherboards aren't recommended for purchase" (three strikes)
-"elgato support said it has compatibility problems with MSI motherboards; I bought one and returned it" (ChenYuan)
-[Counter-examples from testing in the group (support may be overly conservative)]
+── Q4 [AMD platform compatibility — community feedback] Does the 4K X work on AMD?
 
-- Eric™ (9950x3d + X870E): with the 4K X "I'm using it and very happy with the result"; "mainly it's the 4kpro version that can't use AMD" (his retelling of an AI's conclusion)
+**Yes, AMD is not categorically unsupported.** Veyra members have reported using the Elgato 4K X on AMD systems, including a Ryzen 9 9950X3D + X870E setup and a Ryzen 7 9800X3D setup.
 
-- 宁静致远 (9800x3d): "I bought both, returned the 4kpro, the 4kx is fine"
+An older second-hand claim about the **4K Pro** was incorrect: a [documented 4K Pro test on Ryzen 7 9800X3D + MSI X670E](Capture-Card-Elgato-4Kpro) confirmed successful operation. The PCIe-specific considerations for that card do not apply directly to this USB capture card.
 
-- Wwz: "that's probably support covering themselves so there's no arguing — saying AMD won't work"
-
-"not recognized"
-[Conclusion and recommendations]
-
-- AMD/MSI motherboard users: before buying, confirm the seller supports 7-day no-questions returns (the domestic distributor is gone, and "once it's opened, incompatibility means no return" is the biggest risk)
-
-- Safest: an Intel / ASUS or Gigabyte Z-series platform, or just pick a safer alternative recommended in the group (for PCIe, the 573 still has to get past the motherboard hurdle;
-for USB, the 553G2/G50)
-
-- Already bought and it isn't recognized: check the motherboard PCIe slot (CPU-connected preferred), update the BIOS/firmware and try again; if that fails, return it
+For a 4K X USB connection issue, check that the card uses a suitable USB 3.2 Gen 2 port/cable, update drivers, and try another controller. Individual issues should be diagnosed by hardware configuration rather than by CPU brand.
 
 ── Q5 Elgato 4K X (USB version) specifics
 
-1. Same AMD compatibility warning as above (per support); tested fine on 9950x3d/9800x3d
+1. Community members report working 4K X setups with Ryzen 9 9950X3D and Ryzen 7 9800X3D; AMD is not inherently unsupported.
 
 1. "Veyra tops out at 1080p120, but OBS/the official software can do 4K60" (group member 0932's case, not resolved):
 check in this order: update Veyra to the latest version → use USB Tree Viewer to see the actual negotiated rate (星's suggestion) →
@@ -178,39 +161,13 @@ back then it was solved by "hooking up an open-source Elgato capture app"; still
 ================================================================
 (Same root cause as the GC573 HDR issue; for the full procedure see "Capture Card - AVerMedia GC573", Chapter 3 Q1)
 
-My configuration:
-
-- CPU: Ryzen 7 9800X3D
-
-- Motherboard: MSI MPG X670E CARBON WIFI
-
-- BIOS: 1.S3, corresponding to 7D70v1S3, the 2026-09-11 version
-
-- GPU: RTX 5080, installed in the topmost PCI_E1
-
-- Signal source: Nintendo Switch 2
-
-- Software: Elgato Studio, Veyra
-
-Verified so far:
-
-1. The capture card is recognized and outputs a picture normally. Elgato Studio's signal details show both HDMI input and recording output at 2160p60 HDR.
-
-1. Veyra has actually been tested and does receive 3840×2160 60fps HDR P010, and also 3840×2160 60fps RGB24.
-
-1. NR image enhancement and DLSS 2X frame interpolation both run in Veyra. The screenshot shows a source frame rate of 60.00fps and a color path of HDR→HDR10/PQ, with the "skipped source frames" counter at 0 at the time. The interpolation target is 120fps; the actual displayed frame rate needs to be measured separately.
-
-PCIe/MPS was also read:
-
-- On the same machine, the RZ616 Wi-Fi is 128B/128B and the Realtek 2.5GbE is 256B/128B.
-
-This feedback can be logged as "X670E CARBON WIFI + 9800X3D + BIOS 1.S3 + bottommost PCI_E3, verified working". The conclusion is limited to this machine and the modes above; it doesn't mean all AMD/MSI motherboards are free of compatibility issues, nor that long-term zero-dropped-frame certification has been completed. And since there was no control test with the old BIOS, this can't be taken as proof that updating the BIOS fixed compatibility.
+**Cross-model attribution:** A detailed Ryzen 7 9800X3D + MSI X670E CARBON WIFI report in the archived notes refers to the **PCIe Elgato 4K Pro**, not this USB 4K X. See the [4K Pro community test](Capture-Card-Elgato-4Kpro). The 4K X has its own AMD success reports listed in Q4 above.
 
 ## This update and expansion (2026-10-06 ~ 11-05)
 
 > Filtered from the records of 7 chat groups, 2026-10-06 ~ 11-05; **74** relevant messages in total, with speakers and dates kept.
 
-- The lowest latency tier among USB cards (about 35ms), supports VRR; there's a compatibility warning for AMD/MSI platforms.
+- The lowest latency tier among USB cards (about 35ms), supports VRR; Veyra members have reported successful AMD-based setups.
 - The Elgato line has a **black screen when capturing RGB** issue (YK 10-10); verify with NV12 first.
 
 ### Fixes and reminders

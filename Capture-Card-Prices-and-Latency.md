@@ -105,7 +105,7 @@
 - **HDR:** 4K60
 - **Color depth:** Not specified
 - **Ease of setup:** Not specified
-- **Buying notes:** Best value on the used market
+- **Buying notes:** Best value on the used market; Veyra community reports successful operation on AMD platforms
 
 ### ASUS CU 4K PRO
 
@@ -137,7 +137,7 @@
 - **HDR:** 4K60
 - **Color depth:** Not specified
 - **Ease of setup:** Not specified
-- **Buying notes:** HDMI 2.1 passthrough; picky about motherboard vendor
+- **Buying notes:** HDMI 2.1 passthrough; AMD Ryzen 7 9800X3D + MSI X670E community test confirmed working (check PCIe slot/BIOS details)
 
 ### Magewell 11152
 
@@ -233,7 +233,7 @@
 - **HDR:** 4K60
 - **Color depth:** 10-bit
 - **Ease of setup:** Plug and play
-- **Buying notes:** VRR support; compatibility warnings on AMD platforms
+- **Buying notes:** VRR support; community members report successful use on AMD systems
 
 ### Acasis VC007 Pro
 

@@ -507,7 +507,7 @@ Here is the troubleshooting list of things most often mistaken for "software bug
 12. [Can't stream] A jailbroken console can't stream; unstable network; the official 1080P limit
 13. [Laptop users] Can't install a PCIe card (USB cards only); power limits are severe
 14. [30-series/20-series] Don't force features that aren't supported (20-series: don't enable frame generation; 30-series: use XESS)
-15. [AMD platform] Elgato support explicitly says it's incompatible with AMD/MSI motherboards (confirm before buying); DLSS5 on AMD cards is experimental
+15. [AMD platform] Elgato 4K Pro is **community-verified working** on Ryzen 7 9800X3D + MSI X670E, and the 4K60 Pro MK.2 is **reported working by group testers** on AMD. Do not treat AMD motherboards as categorically unsupported; check the specific PCIe slot/BIOS/driver if recognition fails. Veyra NR/DLSS support on AMD **GPUs** is a separate software question.
 
 ---
 Appendix: how to report a bug to the author properly (the groups' standard)

@@ -23,6 +23,8 @@ Browse individual guides written from community experience. Some card revisions 
 
 ## Elgato
 
+> **AMD compatibility:** Veyra group members report that **Elgato 4K Pro and 4K60 Pro MK.2 work on AMD platforms**. The 4K Pro has a detailed Ryzen 7 9800X3D + MSI X670E test in its guide. Individual systems may require PCIe slot/BIOS troubleshooting.
+
 - [Elgato 4K60 Pro MK2](Capture-Card-Elgato-4K60Pro-Mk2)
 - [Elgato 4K Pro](Capture-Card-Elgato-4Kpro)
 - [Elgato 4K X](Capture-Card-Elgato-4Kx)

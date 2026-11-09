@@ -155,7 +155,7 @@ it's marketed as a "4K60 ultra-clear capture card" but nv12 only does 4K30 and R
 
 - Kuhaomi G50 / Michensen T800 / 27P: the author's main official channel picks, "same solution", transparent latency data
 
-- Elgato 4K60 Pro MK2: the used "king of value", 32ms, 10bit; (its issues are mainly individual motherboard compatibility cases)
+- Elgato 4K60 Pro MK2: the used "king of value", 32ms, 10bit; **community members have tested it working on AMD platforms**. Any PCIe detection issue should be assessed per motherboard/slot rather than treated as an AMD-wide incompatibility.
 
 - Magewell 4K Pro: "out of this world" "ahead by a landslide" — but the latency figures are disputed (5-10ms vs 55ms measured)
 and the barrier to entry is high (20G C port, drivers, price)

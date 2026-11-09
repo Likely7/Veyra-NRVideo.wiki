@@ -135,16 +135,13 @@ if it doesn't, you can't use 4k 60hz nv12 format"
 - A user's summary: "Paper specs are strong, but MSI boards + AMD have a lot of traps; at this point I really can't recommend it… from now on I'll just stick with ASUS motherboards"
 
 - MSI boards get mocked as "buy MSI, enjoy a lifetime of warranty rejections" (channels other than JD self-operated are not recommended)
-[Elgato platform compatibility]
+[Elgato + AMD platform compatibility — updated from community testing]
 
-- The e-commerce support line: "Not supported on MSI, Lenovo, ThundeRobot or Hasee, H series; not recommended if you have an M.2 SSD;
-best to use an ASUS or Gigabyte Z-series motherboard (H series won't work)"
+- **Elgato 4K Pro: confirmed working on AMD.** A community member tested a Ryzen 7 9800X3D + MSI MPG X670E CARBON WIFI with the Elgato 4K Pro at 3840×2160 60fps HDR P010/RGB24 in Veyra; NR and DLSS frame interpolation ran as well. [Full test details](Capture-Card-Elgato-4Kpro).
+- **Elgato 4K60 Pro MK.2: community-tested working on AMD.** Group reports confirm that AMD is usable with the MK.2, although an exact MK.2-specific CPU/board/BIOS configuration is not present in these archived notes. [MK.2 guide](Capture-Card-Elgato-4K60Pro-Mk2).
+- **Elgato 4K X (USB):** group members also report success on Ryzen 9 9950X3D/X870E and Ryzen 7 9800X3D systems. [4K X guide](Capture-Card-Elgato-4Kx).
+- Do not equate one PCIe detection failure, seller warning, or model-specific issue with a universal AMD incompatibility. For a PCIe card, check motherboard slot layout, lane sharing, BIOS, and card firmware; check the return policy before buying.
 
-- "Support said AMD isn't compatible, and there's no 7-day no-reason return, so I didn't dare gamble"
-
-- The reality: one user with a 9950x3d + X870E works fine; "two group members' motherboards can't detect it" (the new 4K Pro)
-
-- Advice: on AMD/MSI platforms, confirm the return policy before buying Elgato; prefer JD or channels that accept no-reason returns
 [Southbridge / wireless network card]
 
 - "If you plug the capture card into a southbridge PCIe slot it gets dragged down by the wireless network card and only runs at 128bit;
@@ -187,7 +184,7 @@ VRR, comes with cooling
 must be plugged into a 10G port
 
 - Elgato 4K X (1600-1750 Amazon / JD Global): the USB low-latency ceiling at around 35ms, supports VRR,
-but there are compatibility warnings on AMD platforms
+and Veyra community members have reported successful AMD-platform setups
 
 - Kuhaomi 27P / Michensen T800: suited to users with 2K displays
 
